@@ -1,0 +1,78 @@
+{
+  "urls": {
+    "demoPage": "https://cui-ra.aat.platform.hmcts.net/demo",
+    "base": "https://cui-ra.aat.platform.hmcts.net",
+    "demoEndpoint": "/demo",
+    "reasonableAdjustmentEndpoint": "/journey/flags/display/PF0001-RA0001",
+    "bringSupportEndpoint": "/journey/flags/display/PF0001-RA0001-RA0005",
+    "buildingAdjustmentEndpoint": "/journey/flags/display/PF0001-RA0001-RA0004",
+    "comfortAdjustmentEndpoint": "/journey/flags/display/PF0001-RA0001-RA0006",
+    "communicationAdjustmentEndpoint": "/journey/flags/display/PF0001-RA0001-RA0008",
+    "documentAdjustmentEndpoint": "/journey/flags/display/PF0001-RA0001-RA0002",
+    "hearingAdjustmentEndpoint": "/journey/flags/display/PF0001-RA0001-RA0007",
+    "reviewPageEndpoint": "/review"
+  },
+  "locators": {
+    "usernameInput": "input#username",
+    "passwordInput": "input#password",
+    "firstInputField": "input#first-search-field",
+    "startDate": "input#startTimestamp",
+    "endDate": "input#endTimestamp",
+    "caseRefInputField": "input#caseRef",
+    "caseTypeIdInputField": "input#caseTypeId",
+    "jurisdictionInputField": "input#caseJurisdictionId",
+    "activitySelect": "select#activity",
+    "mainContent": "#main-content",
+    "checkBoxFirst": "_enabled-PF000"
+  },
+  "inputs": {
+    "username": "lautest@test.com",
+    "password": "Password12",
+    "userId": "user-rr",
+    "startDate": "2025-03-09T12:04:52",
+    "endDate": "2025-05-11T12:04:56",
+    "startDateTyped": "09032025",
+    "endDateTyped": "11052025",
+    "startTimeTyped": "100000",
+    "endTimeTyped": "120000",
+    "caseTypeId": "CIVIL",
+    "logOnsUserId": "d821d20a-e1ac-456a-a465-2e4e52a68e77",
+    "deletedUserId": "4f18-b03b-7d2042209344",
+    "deleteSearchStartDate": "2023-07-03T12:04:52"
+  },
+  "elementNames": {
+    "newJourney": "Enter New Journey",
+    "reasonableAdjustmentH1": "Do you have a physical, mental or learning disability or health condition that means you need support during your case?",
+    "reasonableAdjustmentH2": "Contact us for help",
+    "reasonableAdjustmentP": "They cannot give you legal advice",
+    "skipToMain": "Skip to main content",
+    "buildingAdjustmentH1": "I need adjustments to get to, into and around our buildings",
+    "documentAdjustmentH1": "I need documents in an alternative format",
+    "communicationAdjustmentH1": "I need help communicating and understanding",
+    "comfortAdjustmentH1": "I need something to feel comfortable during my hearing",
+    "bringSupportH1": "I need to bring support with me to a hearing",
+    "hearingAdjustmentH1": "I need to request a certain type of hearing",
+    "reviewPageH1": "Review the support you've requested",
+    "reviewPageH2": "Reasonable adjustments",
+    "reviewPageH3": "New support you want to request now",
+    "reasonableAdjustmentTitle": "Reasonable adjustment",
+    "buildingAdjustmentTitle": "I need adjustments to get to, into and around our buildings - Reasonable Adjustments – HMCTS - GOV.UK",
+    "documentAdjustmentTitle": "I need documents in an alternative format - Reasonable Adjustments – HMCTS - GOV.UK",
+    "communicationAdjustmentTitle": "I need help communicating and understanding - Reasonable Adjustments – HMCTS - GOV.UK",
+    "comfortAdjustmentTitle": "I need something to feel comfortable during my hearing - Reasonable Adjustments – HMCTS - GOV.UK",
+    "bringSupportTitle": "I need to bring support with me to a hearing - Reasonable Adjustments – HMCTS - GOV.UK",
+    "hearingAdjustmentTitle": "I need to request a certain type of hearing - Reasonable Adjustments – HMCTS - GOV.UK",
+    "reviewPageTitle": "Review the support you've requested - Reasonable Adjustments – HMCTS - GOV.UK",
+    "continueBtn": "Continue",
+    "submitBtn": "Submit",
+    "newSupportBtn": "Add a new support request"
+  },
+  "links": {
+    "errorSummaryLink": "error-id-_enabled-PF",
+    "cancelLink": "Cancel",
+    "contactCourtLink": "contact the court"
+  },
+  "texts": {
+    "newTabWarning": "(opens in a new tab)"
+  }
+}
